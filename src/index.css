@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #333;
+  color: #fff;
+  font-family: sans-serif;
+  padding: 2rem;
+}
+
+.new-item-form {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+}
+
+.form-row label {
+  font-size: 1.25rem;
+}
+
+.form-row input {
+  background: #444;
+  border: 1px solid #555;
+  color: #fff;
+  border-radius: .25rem;
+  padding: .25rem .5rem;
+  outline: none;
+}
+
+.form-row input:focus {
+  border-color: hsl(200, 100%, 50%);
+}
+
+.btn {
+  background: hsl(200, 100%, 50%, 0.1);
+  border: 1px solid hsl(200, 100%, 50%);
+  color: hsl(200, 100%, 50%);
+  padding: .25rem .5rem;
+  border-radius: .25rem;
+  cursor: pointer;
+  outline: none;
+}
+
+.btn:hover, .btn:focus-visible {
+  background: hsl(200, 100%, 50%, 0.2);
+}
+
+.btn.btn-danger {
+  background: hsl(0, 100%, 50%, 0.1);
+  border: 1px solid hsl(0, 100%, 50%);
+  color: hsl(0, 100%, 50%);
+}
+
+.btn.btn-danger:hover, .btn.btn-danger:focus-visible {
+  background: hsl(0, 100%, 50%, 0.2);
+}
+
+.header {
+  font-size: 1.5rem;
+  margin-top: 1.5rem;
+  margin-bottom: .5rem;
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.list li {
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+}
+
+.list li label {
+  display: flex;
+  gap: .25rem;
+  cursor: pointer;
+  align-items: center;
+}
+
+.list li:has(input:checked) label {
+  color: #999;
+  text-decoration: line-through;
+}
